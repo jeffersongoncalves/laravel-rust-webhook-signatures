@@ -1,0 +1,21 @@
+[package]
+name = "laravel-rust-webhook-signatures"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Webhook signature verification for Laravel for Rust: GitHub, Mailgun, Postmark, Resend/Svix, SendGrid and AWS SNS, with a route middleware"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-webhook-signatures"
+keywords = ["laravel", "webhook", "signature", "hmac", "middleware"]
+
+[dependencies]
+base64 = "0.22"
+hex = "0.4"
+laravel-rust = { version = "0.1.4", default-features = false }
+ring = "0.17"
+serde_json = "1"
+serde_urlencoded = "0.7"
+x509-cert = { version = "0.2", features = ["pem"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
