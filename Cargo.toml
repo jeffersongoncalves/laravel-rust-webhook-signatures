@@ -9,13 +9,13 @@ repository = "https://github.com/jeffersongoncalves/laravel-rust-webhook-signatu
 keywords = ["laravel", "webhook", "signature", "hmac", "middleware"]
 
 [dependencies]
-base64 = "0.22"
+base64 = "0.23"
 hex = "0.4"
 laravel-rust = { version = "0.1.4", default-features = false }
 ring = "0.17"
 serde_json = "1"
 serde_urlencoded = "0.7"
-x509-cert = { version = "0.2", features = ["pem"] }
+x509-cert = { version = "0.3", features = ["pem"] }
 
 [dev-dependencies]
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
