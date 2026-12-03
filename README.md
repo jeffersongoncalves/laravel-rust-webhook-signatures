@@ -2,6 +2,10 @@
 
 # Laravel Rust Webhook Signatures
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-webhook-signatures?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-webhook-signatures/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-webhook-signatures/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-webhook-signatures/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-webhook-signatures?style=flat-square)](LICENSE.md)
+
 Webhook signature verification for [Laravel for Rust](https://laravel.com/rust):
 
 | Provider | Scheme | Secret |
