@@ -490,8 +490,8 @@ async fn sns(webhook: Webhook<'_>, topic_arn: &str, tolerance: u64) -> bool {
         return false;
     };
     let key = certificate
-        .tbs_certificate
-        .subject_public_key_info
+        .tbs_certificate()
+        .subject_public_key_info()
         .subject_public_key
         .raw_bytes();
     // SignatureVersion 1 = SHA1, 2 = SHA256.
