@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-webhook-signatures"
+name = "jeffersongoncalves-laravel-rust-webhook-signatures"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Webhook signature verification for Laravel for Rust: GitHub, Mail
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-webhook-signatures"
 keywords = ["laravel", "webhook", "signature", "hmac", "middleware"]
+
+[lib]
+name = "laravel_rust_webhook_signatures"
 
 [dependencies]
 base64 = "0.23"

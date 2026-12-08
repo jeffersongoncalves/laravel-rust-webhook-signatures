@@ -27,7 +27,7 @@ Rust port of [jeffersongoncalves/laravel-webhook-signatures](https://github.com/
 
 ```toml
 [dependencies]
-laravel-rust-webhook-signatures = "0.2"
+jeffersongoncalves-laravel-rust-webhook-signatures = "0.2"
 ```
 
 ```rust
