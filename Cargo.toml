@@ -14,7 +14,7 @@ name = "laravel_rust_webhook_signatures"
 [dependencies]
 base64 = "0.23"
 hex = "0.4"
-laravel-rust = { version = "0.2.0", default-features = false }
+laravel-rust = { version = "0.3.0", default-features = false }
 ring = "0.17"
 serde_json = "1"
 serde_urlencoded = "0.7"
